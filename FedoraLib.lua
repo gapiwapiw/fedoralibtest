@@ -427,7 +427,7 @@ local tabButtons = {}
         end
 
         local view = Instance.new("ScrollingFrame")
-        view.Size = UDim2.new(1, -8, 1, 0)
+        view.Size = UDim2.new(1, 0, 1, 0)
         view.BackgroundTransparency = 1
         view.Visible = (index == 1)
         view.BorderSizePixel = 0
